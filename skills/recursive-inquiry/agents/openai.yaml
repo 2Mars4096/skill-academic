@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recursive Inquiry"
+  short_description: "Turn a puzzle into a testable claim or decision"
+  default_prompt: "Use $recursive-inquiry to explore what surprised me and find the smallest check that could change my view."

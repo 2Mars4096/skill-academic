@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Discussion"
+  short_description: "Keep a research note and develop the next question"
+  default_prompt: "Use $research-discussion to update our working note and ask the next question worth discussing."
